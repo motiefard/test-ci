@@ -42,8 +42,8 @@ jobs:
         uses: actions/setup-python@v6
         with:
           # python-version: '3.12'
-          # python-version: ${{ inputs.python_version || '3.12' }}
-          python-version: ${{ github.event.inputs.python_version || '3.12' }}
+          python-version: ${{ inputs.python_version || '3.12' }}    #more modern - Applies to workflow_dispatch (manual trigger) and workflow_call (reusable workflow)
+          # python-version: ${{ github.event.inputs.python_version || '3.12' }}   #Applies to workflow_dispatch only
 
       - name: Install dependencies
         run: |
