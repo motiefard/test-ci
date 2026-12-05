@@ -9,14 +9,14 @@ on:
   workflow_dispatch:
     inputs:
       python_version:
-      description: 'Select Python version'
-      required: true
-      type: choice
-      options:
-        - '3.11'
-        - '3.12'
-        - '3.13'
-      default: '3.12'
+        description: 'Select Python version'
+        required: true
+        type: choice
+        options:
+          - '3.11'
+          - '3.12'
+          - '3.13'
+        default: '3.12'
   schedule:
     - cron: '0 2 * * 1'
 
