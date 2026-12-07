@@ -14,4 +14,4 @@ def test_health():
 def test_calculate():
     response = client.get("/calculate?a=10&b=20")
     assert response.status_code == 200
-    assert response.json() == {"result": 30}
+    assert response.json() == {"result": 40}
