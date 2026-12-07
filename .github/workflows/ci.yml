@@ -63,7 +63,8 @@ jobs:
           python -m pytest tests/ --verbose \
             --cov=app --cov-report=term-missing \
             --cov-fail-under=80
-
+      
+      # SAST=(Static Application Security Testing)
       - name: Run SAST analysis
         run: bandit -r app/
 
