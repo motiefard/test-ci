@@ -1,3 +1,2 @@
 fastapi
 uvicorn
-flask==0.5

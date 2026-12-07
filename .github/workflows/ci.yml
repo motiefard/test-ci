@@ -68,6 +68,7 @@ jobs:
       - name: Run SAST analysis
         run: bandit -r app/
 
+      #  pip-audit is an SCA (Software Composition Analysis) tool that checks whether the Python packages declared in your requirements.txt have known security vulnerabilities.
       - name: Scan Python dependencies
         run: pip-audit -r requirements.txt
 
